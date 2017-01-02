@@ -7,4 +7,8 @@
 # API说明
 strongloop API
 先实现基本注册
+git url：http://git.netplusw.com/npw/fitnessapi.netplusw.com.git
+
+# APP UI
+git url：http://git.netplusw.com/npw/fitnessapp.netplusw.com.git
 
