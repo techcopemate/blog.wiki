@@ -143,6 +143,7 @@ slc ctl --control http://180.76.163.142:8701/
 wget https://deb.nodesource.com/setup_6.x
 sudo apt-get install nodejs
 
+npm install loopback-connector-mongodb --save
 
 ## 配置rabbitMQ stomp
 ——安装rabbitMQ，注意版本，不要太低，默认stable版本为3.2.4
